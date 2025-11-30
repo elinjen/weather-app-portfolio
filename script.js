@@ -1,4 +1,4 @@
-const apiKey = import.meta.env.VITE_OPEN_WEATHER_KEY;
+const apiKey = OPEN_WEATHER_KEY;
 
 //Handle search
 const button = document.querySelector('.material-symbols-outlined');
