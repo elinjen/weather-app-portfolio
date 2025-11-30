@@ -1,0 +1,110 @@
+body {
+    font-family: "Tiktok Sans", serif;
+    background: linear-gradient(to bottom, #ccccff 0%, #ffff66 100%);
+}
+
+#city-input {
+border-radius: 10px;
+padding: 5px;
+border: none;
+box-shadow: 2px 3px 10px grey;
+position: absolute;
+background-color: white;
+margin-top: 15px;
+}
+
+#city-input:hover {
+    background: #d9d9db;
+    transition-duration: 0.5s
+}
+
+.material-symbols-outlined {
+    position: relative;
+    left: 125px;
+    cursor: pointer;
+    top: 15px;
+}
+
+.weather-page {
+ flex-direction: column;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon-container {
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    background-color: hsl(233, 100%, 100%, 0.2);
+    border-radius: 50px;
+    border: solid hsl(233, 100%, 100%, 0.5);
+    padding: 15px;
+}
+
+.weather-icon {
+    height: 6em;
+    width:auto;
+    margin: 0px
+}
+
+.info-container {
+    margin: 10px 0px;
+    display:flex;
+    justify-content: space-evenly;
+}
+
+.wind-container, .humidity-container, .pressure-container {
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+    background-color: hsl(233, 100%, 100%, 0.2);
+    border-radius: 50px;
+    border: solid hsl(233, 100%, 100%, 0.5);
+    padding: 10px 20px;
+}
+
+    
+
+.start-page {
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    padding: 60px;
+    margin: 80px; 
+    background-color: hsl(233, 100%, 100%, 0.2);
+    border-radius: 50px;
+    border: solid hsl(233, 100%, 100%, 0.5);
+}
+
+.start-img {
+    height: 100px;
+    width:auto
+}
+
+.error-page {
+    flex-direction:column;
+    align-items: center;
+    justify-content: center;
+}
+
+.error-page h2 {
+    margin-top: 50px;
+    margin-bottom: 0px;
+    padding: 15px;
+    background-color: hsl(233, 100%, 100%, 0.2);
+    border-radius: 50px;
+    border: solid hsl(233, 100%, 100%, 0.5);
+}
+.error-img{
+    height:auto;
+    width: 400px;
+    
+ 
+}
+
